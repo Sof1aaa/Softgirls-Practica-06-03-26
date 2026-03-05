@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Perfil STEM-Connect</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>Registro de Perfil STEM</h1>
+        <p>Únete a la red global de gente buscando y formando gente.</p>
+    </header>
+
+    <form>
+        <fieldset>
+            <legend>1. Identidad Profesional</legend>
+            <div class="grid">
+                <div class="field">
+                    <label>Nombre Completo</label>
+                    <input type="text" placeholder="Ej: Jane Doe">
+                </div>
+                <div class="field">
+                    <label>Correo Electrónico</label>
+                    <input type="email" placeholder="JaneDoe@mail.com">
+                </div>
+                <div class="field">
+                    <label>Título Académico</label>
+                    <select>
+                        <option>Estudiante</option>
+                        <option>Técnica</option>
+                        <option>Tecnología</option>
+                        <option>Ingeniería</option>
+                        <option>Licenciatura</option>
+                        <option>Posgrado</option>
+                        <option>Doctorado</option>
+                    </select>
+                </div>
+                <div class="field">
+                    <label>LinkedIn (URL)</label>
+                    <input type="url">
+                </div>
+                <div class="field">
+                    <label>País</label>
+                    <input type="text">
+                </div>
+                <div class="field">
+                    <label>Fecha de Nacimiento</label>
+                    <input type="date">
+                </div>
+            </div>
+        </fieldset>
+
+        <fieldset>
+            <legend>2. Trayectoria</legend>
+            <div class="grid">
+                <div class="field">
+                    <label>Área de Especialidad</label>
+                    <input type="text" placeholder="IA, Ciberseguridad, Biotecnología...">
+                </div>
+                <div class="field">
+                    <label>Años de Experiencia</label>
+                    <input type="number" min="0">
+                </div>
+                <div class="field">
+                    <label>Empresa/Universidad</label>
+                    <input type="text">
+                </div>
+                <div class="field">
+                    <label>GitHub/Portafolio</label>
+                    <input type="url">
+                </div>
+                <div class="field">
+                    <label>Idioma Principal</label>
+                    <input type="text">
+                </div>
+                <div class="field">
+                    <label>Nivel de Inglés (%)</label>
+                    <input type="range" min="0" max="100">
+                </div>
+            </div>
+        </fieldset>
+
+        <fieldset>
+            <legend>3. Autoevaluación de Habilidades</legend>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Habilidad (Skill)</th>
+                        <th>Nivel (1-5)</th>
+                        <th>¿Deseas ser formador/a?</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Liderazgo de Proyectos</td>
+                        <td><input type="number" min="1" max="5"></td>
+                        <td><input type="checkbox"></td>
+                    </tr>
+                    <tr>
+                        <td>Programación/Análisis</td>
+                        <td><input type="number" min="1" max="5"></td>
+                        <td><input type="checkbox"></td>
+                    </tr>
+                    <tr>
+                        <td>Investigación Científica</td>
+                        <td><input type="number" min="1" max="5"></td>
+                        <td><input type="checkbox"></td>
+                    </tr>
+                    <tr>
+                        <td>Comunicación / Pitch</td>
+                        <td><input type="number" min="1" max="5"></td>
+                        <td><input type="checkbox"></td>
+                    </tr>
+                </tbody>
+            </table>
+        </fieldset>
+
+        <fieldset>
+            <legend>4. Otros detalles</legend>
+            <div class="field">
+                <label>Biografía Resumida</label>
+                <textarea rows="4"></textarea>
+            </div>
+            <div class="grid">
+                <div class="field">
+                    <label>Disponibilidad (Horas/mes)</label>
+                    <input type="number">
+                </div>
+                <div class="field">
+                    <label>Foto de Perfil</label>
+                    <input type="file">
+                </div>
+                <div class="field radio-group">
+                    <label>Tipo de Cuenta:</label>
+                    <input type="radio" name="type" checked> Mentor 
+                    <input type="radio" name="type"> Aprendiz
+                </div>
+            </div>
+        </fieldset>
+
+        <button type="submit">Guardar Perfil</button>
+    </form>
+</div>
+</body>
+</html>
